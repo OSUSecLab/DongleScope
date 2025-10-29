@@ -1,7 +1,8 @@
 import time
 from settings import *
 from bluetooth import *
-import pyble
+import socket
+import pyble 
 from OBDPeripheral import MyPeripheral
 
 # query dongle configuration with dongle index
